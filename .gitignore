@@ -1,0 +1,13 @@
+# Godot 4 编辑器缓存与导入产物
+.godot/
+*.translation
+
+# 导出产物
+build/
+export/
+*.exe
+*.pck
+
+# 系统文件
+.DS_Store
+Thumbs.db
